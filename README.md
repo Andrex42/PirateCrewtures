@@ -14,6 +14,8 @@ Pirate Crewtures
 
 ## Gameplay
 
+[Watch the Pirate Crewtures trailer on YouTube](https://www.youtube.com/watch?v=q5xxf3dq51A)
+
 ![Third-person gameplay in the forest arena, with the match timer and player HUD visible](assets/gameplay.png)
 
 ## Demo and full-game scope
