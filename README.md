@@ -12,6 +12,10 @@ Pirate Crewtures
 
 **Pirate Crewtures** is a competitive third-person hero shooter with a treasure hunt inspired by Capture the Flag. The **Pirate Owls** and **Sea Wolves** each have a chest hidden near the opposing crew's ship. Both crews fight over a single map that reveals where the chests are buried.
 
+## Gameplay
+
+![Third-person gameplay in the forest arena, with the match timer and player HUD visible](assets/gameplay.png)
+
 ## Demo and full-game scope
 
 | | Playable demo | Planned full game |
